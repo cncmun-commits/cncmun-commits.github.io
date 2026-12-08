@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdul Muneer CNC</title>
+<meta name="claude:search" content="A one-page personal portfolio website for a senior CNC programmer and furniture joinery designer, in English and Arabic. Visitors read the profile, a step-by-step production process, work history, software and machines, browse photo galleries of finished kitchens, wardrobes and workshop machines in a viewer, and find phone, WhatsApp and email. Dark workshop look with oak tones and a CNC nesting sheet drawing used as the navigation. Also called a resume site, CV website or personal homepage.">
+<meta name="description" content="Abdul Muneer, Senior CNC Programmer and CNC Department Supervisor in Jeddah, Saudi Arabia. 10+ years in furniture and joinery manufacturing across the GCC.">
+<meta name="author" content="Abdul Muneer">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Abdul Muneer · Senior CNC Programmer, Jeddah">
+<meta property="og:description" content="CNC programming, nesting and production leadership for furniture and joinery. 10+ years across Saudi Arabia, the UAE, Oman and Qatar.">
+<meta name="theme-color" content="#14110e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c98f55'/%3E%3Crect x='5' y='5' width='13' height='22' fill='%231a120b'/%3E%3Crect x='20' y='5' width='7' height='10' fill='%231a120b'/%3E%3Ccircle cx='24' cy='22' r='4' fill='%23ff6a3d'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Abdul Muneer","jobTitle":"Senior CNC Programmer, CNC Department Supervisor","worksFor":{"@type":"Organization","name":"IHOME"},"address":{"@type":"PostalAddress","addressLocality":"Jeddah","addressCountry":"SA"},"telephone":"+966551896435","email":"mailto:cnc.mun@gmail.com","knowsLanguage":["en","ar","hi","ml","ta"],"knowsAbout":["CNC programming","Nesting","Furniture manufacturing","Joinery","IMOS","AutoCAD","Biesse Works","ArtCAM"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a craftsman's personal site, confident and exact, no slogans
+   IDEA   a CNC nesting sheet: the page is cut from one board, parts labelled with their sizes
+   PICTURE the hero is a full nesting layout of a 2440 x 1220 board; each part is a section link, one toolpath being cut
+   COLOUR fixed workshop palette: charcoal ground, oak parts and bands, one cut-orange accent for the router and actions
+   TYPE   Barlow Condensed 700 (machine-plate lettering) + Barlow; Cairo for Arabic
+   LAYOUT name and role across the top, sheet full width beneath; on a phone the sheet turns upright */
+:root{color-scheme:dark;--bg:#14110e;--panel:#1e1914;--line:#3a3028;--ink:#f3ece2;--mute:#bfb2a0;--oak:#c98f55;--oakd:#a8733f;--oakl:#e3b47e;--board:#2b231c;--cut:#ff6a3d;--dark:#1a120b;--hf:"Barlow Condensed",Barlow,sans-serif;--bf:Barlow,system-ui,sans-serif}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+:root[lang=ar]{--hf:Cairo,sans-serif;--bf:Cairo,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--bf);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--hf);font-weight:700;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+[lang=ar] h1,[lang=ar] h2,[lang=ar] h3{letter-spacing:0;line-height:1.25}
+h2{font-size:clamp(34px,4.4vw,52px)}
+h3{font-size:24px}
+p{margin:0 0 1em}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;font-size:18px;margin-top:14px}
+.sechead{display:flex;justify-content:space-between;align-items:end;gap:16px 40px;flex-wrap:wrap;margin-bottom:32px}
+.sechead .lead{margin:0}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+nav .brand{font:700 22px var(--hf);text-decoration:none;margin-inline-end:auto;display:flex;align-items:center;gap:10px}
+nav .brand i{width:14px;height:14px;border-radius:50%;background:var(--cut);box-shadow:0 0 0 4px color-mix(in srgb,var(--cut) 30%,transparent)}
+nav .links{display:flex;gap:4px 20px;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:var(--mute);font-weight:500;padding:8px 0}
+nav .links a:hover{color:var(--ink)}
+.lang{min-height:44px;padding:8px 14px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 16px Cairo,Barlow,sans-serif;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:6px;text-decoration:none;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;font:600 16px var(--bf)}
+.btn.go{background:var(--cut);border-color:var(--cut);color:#1a0b04}
+.btn:hover,.lang:hover{filter:brightness(1.12)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--oakl);outline-offset:3px}
+.btn svg{width:20px;height:20px;flex:none}
+
+.hero{padding-bottom:clamp(28px,4vw,56px)}
+.hero h1{font-size:clamp(60px,10vw,128px);line-height:.92;letter-spacing:-.02em}
+[lang=ar] .hero h1{line-height:1.1}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px 48px;align-items:end}
+.role{font:600 clamp(20px,2.2vw,26px)/1.3 var(--hf);color:var(--oakl);margin-top:14px}
+.hero .intro p{color:var(--mute);margin-bottom:18px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.sheet{margin-top:clamp(28px,4vw,48px)}
+.sheet svg{width:100%;display:block}
+.sheet .cap{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;color:var(--mute);font-size:14px;margin-top:10px}
+.part rect.p{fill:var(--oak);stroke:var(--oakd);stroke-width:1.5;transition:fill .2s}
+.part.filler rect.p{fill:#8a6a4a;stroke:#6f5238}
+.part a:hover rect.p,.part a:focus rect.p{fill:var(--oakl)}
+.part text{fill:var(--dark)}
+.part .t{font:700 20px var(--hf)}
+.part .d{font:500 13px Barlow,sans-serif;opacity:.8}
+.hole{fill:var(--board)}
+.path{fill:none;stroke:var(--cut);stroke-width:2.5}
+.done{fill:none;stroke:var(--cut);stroke-width:1.5;opacity:.5}
+.rapid{stroke:var(--cut);stroke-width:1.5;stroke-dasharray:2 6;opacity:.8}
+.bit{fill:var(--cut)}
+
+.stats{background:var(--oak);color:var(--dark)}
+.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px 32px}
+.stat b{display:block;font:700 clamp(52px,6vw,76px)/1 "Barlow Condensed",sans-serif}
+.stat span{display:block;font-weight:600;margin-top:6px}
+.stat small{display:block;font-size:15px;opacity:.8}
+
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+.about figure{margin:0;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.about figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.about figcaption{padding:10px 14px;font-size:14px;color:var(--mute);background:var(--panel)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin:28px 0 0;padding-top:24px;border-top:1px solid var(--line)}
+.facts dt{color:var(--mute);font-size:14px}
+.facts dd{margin:2px 0 0;font-weight:600}
+.caps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:clamp(40px,5vw,64px)}
+.cap3{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:24px}
+.cap3 svg{width:44px;height:44px;margin-bottom:14px}
+.cap3 p{color:var(--mute);margin:8px 0 0}
+
+.proc{border-top:1px solid var(--line)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;position:relative}
+.steps::before{content:"";position:absolute;top:27px;inset-inline:7%;height:3px;background:repeating-linear-gradient(90deg,var(--cut) 0 10px,transparent 10px 16px)}
+.steps li{position:relative;padding:0 10px;text-align:center}
+.steps .ic{width:56px;height:56px;margin:0 auto 14px;border-radius:50%;background:var(--oak);display:grid;place-items:center;position:relative;box-shadow:0 0 0 6px var(--bg)}
+.steps .ic svg{width:30px;height:30px}
+.steps h3{font-size:20px}
+.steps p{color:var(--mute);font-size:15px;margin:6px 0 8px;line-height:1.45}
+.steps small{display:block;color:var(--oakl);font-size:13px;font-weight:600}
+
+.exp{background:var(--panel);border-block:1px solid var(--line)}
+.exp .grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px 56px}
+.job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 28px;padding:26px 0;border-top:1px solid var(--line)}
+.job:first-child{border-top:0;padding-top:0}
+.when{font:700 18px/1.3 var(--hf);color:var(--oakl);white-space:nowrap}
+.when small{display:block;color:var(--mute);font:500 14px var(--bf)}
+.job .at{color:var(--mute);margin:4px 0 10px}
+.job ul{margin:0;padding-inline-start:20px}
+.job li{margin-bottom:4px}
+.job li::marker{color:var(--oak)}
+aside .blk{padding:22px 0;border-top:1px solid var(--line)}
+aside .blk:first-child{border-top:0;padding-top:0}
+aside h3{font-size:20px;color:var(--oakl);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);background:var(--bg);border-radius:4px;padding:5px 11px;font-size:15px}
+.mach{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font-size:15px}
+.mach dt{color:var(--mute);white-space:nowrap}
+.mach dd{margin:0}
+
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:300px;gap:12px}
+.gal.work .g:first-child{grid-column:span 2}
+.g{position:relative;margin:0;border-radius:8px;overflow:hidden;background:var(--panel);border:0;padding:0;cursor:zoom-in;color:inherit;text-align:start;font:inherit}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.g:hover img{transform:scale(1.04)}
+.g span{position:absolute;inset-inline:0;bottom:0;padding:36px 14px 12px;background:linear-gradient(transparent,rgba(12,9,6,.92));font-size:14px;color:#e8dfd2;line-height:1.35}
+.g span b{display:block;font:700 19px/1.25 var(--hf);color:#fff}
+.g em{font-style:normal}
+.floor{border-top:1px solid var(--line)}
+.more{display:flex;justify-content:center;margin-top:18px}
+.more .btn{border-color:var(--oak);color:var(--oakl)}
+.mk.clip:not(.open) .g:nth-child(n+6){display:none}
+.fl.clip:not(.open) .g:nth-child(n+7){display:none}
+.work.clip~.more{display:none}
+.moon{background:var(--panel);border-block:1px solid var(--line)}
+.gal.mk .g:first-child{grid-column:span 2;grid-row:span 2}
+.floor .gal{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g.prod{background:#fff}
+.g.prod img{object-fit:contain;padding:18px 18px 64px}
+.feat{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:var(--panel);border:1px solid var(--oak);border-radius:10px;overflow:hidden;margin-bottom:24px}
+.feat .fi{background:#000;min-height:300px}
+.feat .fi video{width:100%;height:100%;object-fit:cover;display:block}
+.feat .ft{padding:clamp(22px,3vw,40px);align-self:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--cut);color:#1a0b04;font-weight:700;font-size:14px;border-radius:4px;padding:4px 10px;margin-bottom:14px}
+.feat h3{font-size:clamp(30px,3.4vw,42px)}
+.feat p{color:var(--mute);margin:12px 0 18px}
+.feat dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font-size:15px;border-top:1px solid var(--line);padding-top:16px}
+.feat dt{color:var(--oakl);white-space:nowrap}
+.feat dd{margin:0}
+.vid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px 40px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:clamp(14px,2vw,24px);margin-bottom:24px}
+.vid video{width:100%;aspect-ratio:612/1280;max-height:600px;object-fit:cover;border-radius:8px;background:#000;display:block}
+.vid h3{font-size:clamp(28px,3vw,38px)}
+.vid p{color:var(--mute);margin:12px 0 16px}
+.vid .chips span{background:var(--bg)}
+.col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:24px 40px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:clamp(14px,2vw,24px);margin-bottom:24px}
+.col h3{font-size:clamp(28px,3vw,38px)}
+.col p{color:var(--mute);margin:12px 0 16px}
+.col .chips span{background:var(--bg)}
+.cg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);grid-template-rows:190px 190px;gap:10px}
+.cg .g:first-child{grid-row:span 2}
+
+.contact{background:var(--oak);color:var(--dark)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 56px;align-items:center}
+.contact h2{font-size:clamp(44px,6vw,76px)}
+.contact p{font-size:19px;margin-top:14px}
+.contact .acts{margin-top:22px}
+.contact .acts .btn{background:var(--dark);color:#f6e3cb;border-color:var(--dark)}
+.rows{display:grid;gap:10px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#f6e3cb;border-radius:8px;padding-block:10px;padding-inline:18px 10px;flex-wrap:wrap}
+.row small{display:block;font-size:14px;opacity:.75}
+.row a,.row strong{font-weight:700;font-size:19px;text-decoration:none;overflow-wrap:anywhere}
+.row .btn{min-height:44px;padding:8px 16px;background:var(--dark);color:#f6e3cb;border-color:var(--dark)}
+footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;max-width:1240px;margin:0 auto}
+
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1000px);color:var(--ink);overflow:visible}
+dialog::backdrop{background:rgba(8,6,4,.9)}
+dialog img{max-height:74vh;width:auto;margin:0 auto;border-radius:6px}
+dialog .lc{text-align:center;margin:12px 0 0}
+dialog .lc b{display:block;font:700 22px var(--hf)}
+dialog .lc span{color:var(--mute);font-size:15px}
+.lbbar{display:flex;justify-content:center;gap:10px;margin-top:12px}
+.lbbar .n{color:var(--mute);align-self:center;min-width:60px;text-align:center;font-size:14px}
+
+@media (max-width:900px){
+ .hero .top,.about .wrap,.exp .grid,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:240px}
+ .caps{grid-template-columns:minmax(0,1fr)}
+ .feat{grid-template-columns:minmax(0,1fr)}
+ .vid,.col{grid-template-columns:minmax(0,1fr)}
+ .vid video{max-width:360px;margin:0 auto}
+ .floor .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .floor .g.prod{grid-column:span 2}
+ .steps{grid-template-columns:minmax(0,1fr);gap:18px}
+ .steps::before{top:0;bottom:0;inset-inline:27px auto;width:3px;height:auto;background:repeating-linear-gradient(180deg,var(--cut) 0 10px,transparent 10px 16px)}
+ .steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 18px;text-align:start;padding:0}
+ .steps .ic{margin:0;grid-row:span 3}
+}
+@media (max-width:600px){
+ .work.clip~.more{display:flex}
+ .work.clip:not(.open) .g:nth-child(n+6){display:none}
+ .fl.clip:not(.open) .g:nth-child(n+5){display:none}
+ .g span{padding:24px 8px 8px;font-size:12.5px}
+ .g span b{font-size:15px}
+ .g em{display:none}
+ nav .links{display:none}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;gap:8px}
+ .gal.work .g:first-child{grid-column:span 2}
+ .gal.mk .g:first-child{grid-column:span 2;grid-row:auto}
+ .floor .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .floor .g.prod{grid-column:span 2}
+ .cg{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:200px 130px}
+ .cg .g:first-child{grid-column:span 2}
+ .cg .g:first-child{grid-row:auto}
+ .job{grid-template-columns:minmax(0,1fr)}
+ .facts{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.g img{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+ <a class="brand" href="#top"><i></i><span data-t="name1">Abdul Muneer</span></a>
+ <div class="links"><a href="#about" data-t="n_about">Profile</a><a href="#process" data-t="n_proc">Process</a><a href="#experience" data-t="n_exp">Experience</a><a href="#work" data-t="n_work">Finished work</a><a href="#moonkids">Moonkids</a><a href="#floor" data-t="n_floor">Machines</a></div>
+ <button class="lang" id="lang" type="button" lang="ar">العربية</button>
+ <a class="btn go" href="#contact" data-t="n_contact">Contact</a>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+ <div class="top">
+  <div>
+   <h1 data-t="name2">Abdul<br>Muneer</h1>
+   <div class="role" data-t="role">Senior CNC Programmer · CNC Department Supervisor</div>
+  </div>
+  <div class="intro">
+   <p data-t="intro">I take furniture from drawing to finished part: cutting lists, nesting, CNC programs, and the beam saw, boring and edgebanding lines that turn panels into kitchens, wardrobes and interiors. Based in Jeddah, Saudi Arabia.</p>
+   <div class="acts"><a class="btn go" href="#contact" data-t="b_touch">Get in touch</a><a class="btn" href="#work" data-t="b_work">See finished work</a></div>
+  </div>
+ </div>
+ <div class="sheet">
+  <svg id="sheet" role="img" aria-label="Nesting layout of a 2440 by 1220 mm board. Each part links to a section of this page."></svg>
+  <div class="cap"><span data-t="cap1">Board 2440 × 1220 × 18 mm · 9 parts nested · tap a part to jump to it</span><span data-t="cap2">Router path shown in orange</span></div>
+ </div>
+</div></header>
+
+<section class="stats band" aria-label="Key figures"><div class="wrap">
+ <div class="stat"><b>10+</b><span data-t="s1">years of CNC programming and operation</span></div>
+ <div class="stat"><b>4</b><span data-t="s2">GCC countries</span><small data-t="s2b">Saudi Arabia · UAE · Oman · Qatar</small></div>
+ <div class="stat"><b>6</b><span data-t="s3">CAD / CAM and CNC software platforms</span></div>
+ <div class="stat"><b>3</b><span data-t="s4">materials machined</span><small data-t="s4b">Wood · stone · metal</small></div>
+</div></section>
+
+<section class="band about" id="about"><div class="wrap">
+ <div>
+  <h2 data-t="h_about">Profile</h2>
+  <p class="lead" data-t="a_lead">CNC programmer and production supervisor with 10+ years in furniture and joinery manufacturing across Saudi Arabia, the UAE, Oman and Qatar.</p>
+  <p data-t="a_p1">I take a design from drawing to finished part: reviewing technical drawings, preparing cutting lists, programming and nesting on CNC routers, and running the beam saw, boring and edgebanding lines that turn panels into kitchens, wardrobes and interiors.</p>
+  <p data-t="a_p2">Today I lead the CNC machine department at IHOME, Jeddah. My background is a Diploma in Tool &amp; Die Engineering.</p>
+  <dl class="facts">
+   <div><dt data-t="f_loc">Location</dt><dd data-t="f_loc2">Jeddah, Saudi Arabia</dd></div>
+   <div><dt data-t="f_now">Currently</dt><dd data-t="f_now2">CNC Machine Department Supervisor, IHOME</dd></div>
+   <div><dt data-t="f_lang">Languages</dt><dd data-t="f_lang2">English · Arabic · Hindi · Malayalam · Tamil</dd></div>
+   <div><dt data-t="f_edu">Education</dt><dd data-t="f_edu2">Diploma in Tool &amp; Die Engineering</dd></div>
+  </dl>
+ </div>
+ <figure><img src="images/i-000.jpg" alt="Finished kitchen with handleless white wall units and an island" width="512" height="384"><figcaption data-t="figcap">Kitchen and island, components cut, bored and edged on the lines I run</figcaption></figure>
+</div>
+<div class="wrap caps">
+ <div class="cap3">
+  <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="6" width="36" height="32" rx="2" fill="none" stroke="#c98f55" stroke-width="2.5"/><path d="M10 14h14M10 20h24M10 26h18" stroke="#e3b47e" stroke-width="2.5"/><circle cx="34" cy="31" r="4" fill="#ff6a3d"/></svg>
+  <h3 data-t="c1">Drawing to finished part</h3>
+  <p data-t="c1p">Technical drawing review, cutting lists, nesting and CNC programs, through to machining, boring and edgebanding.</p>
+ </div>
+ <div class="cap3">
+  <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="22" width="16" height="16" fill="#c98f55"/><path d="M24 38l8-16 8 16z" fill="#8f8a84"/><rect x="10" y="6" width="24" height="10" fill="none" stroke="#e3b47e" stroke-width="2.5"/></svg>
+  <h3 data-t="c2">Wood, stone and metal</h3>
+  <p data-t="c2p">CNC routing of panels, 2D and 3D routing of marble and stone, and CNC laser cutting of veneer and metal.</p>
+ </div>
+ <div class="cap3">
+  <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="15" fill="none" stroke="#c98f55" stroke-width="2.5"/><path d="M22 22l8-7" stroke="#ff6a3d" stroke-width="3" stroke-linecap="round"/><circle cx="22" cy="22" r="3" fill="#e3b47e"/></svg>
+  <h3 data-t="c3">Leading the machine floor</h3>
+  <p data-t="c3p">Supervising a CNC department: machine setup, calibration, fault finding and keeping production moving.</p>
+ </div>
+</div></section>
+
+<section class="band proc" id="process"><div class="wrap">
+ <div class="sechead"><h2 data-t="h_proc">How a part is made</h2><p class="lead" data-t="p_lead">Every kitchen or wardrobe panel follows the same route: drawing, cutting list, nesting, then sizing, boring, routing and edgebanding.</p></div>
+ <ol class="steps" id="steps"></ol>
+</div></section>
+
+<section class="band exp" id="experience"><div class="wrap">
+ <div class="sechead"><h2 data-t="h_exp">A decade on the production floor</h2></div>
+ <div class="grid">
+  <div id="jobs"></div>
+  <aside>
+   <div class="blk"><h3 data-t="x_soft">Software</h3><div class="chips"><span>IMOS</span><span>AutoCAD</span><span>SketchUp</span><span>ArtCAM</span><span>Biesse Works</span><span data-t="x_cn">Chinese CNC controllers</span></div></div>
+   <div class="blk"><h3 data-t="x_mach">Machines</h3><dl class="mach">
+    <dt data-t="m1">CNC routers</dt><dd>Biesse Rover A-S 1332, Blue Elephant</dd>
+    <dt data-t="m2">Beam saws</dt><dd>SCM, FORMAT</dd>
+    <dt data-t="m3">Edgebanders</dt><dd>SCM, FORMAT, Holzher</dd>
+    <dt data-t="m4">Boring</dt><dd data-t="m4d">Nanxing cabinet boring machines</dd>
+    <dt data-t="m5">Other</dt><dd data-t="m5d">Lock &amp; hinge machines, CNC laser (veneer &amp; metal), stone CNC router</dd>
+   </dl></div>
+   <div class="blk"><h3 data-t="x_flow">Workflow</h3><div class="chips"><span data-t="w1">Drawing review</span><span data-t="w2">Cutting lists</span><span data-t="w3">2D nesting</span><span data-t="w4">3D stone routing</span><span data-t="w5">Machine setup</span><span data-t="w6">Calibration</span><span data-t="w7">Troubleshooting</span><span data-t="w8">Material flow</span></div></div>
+   <div class="blk"><h3 data-t="x_edu">Education</h3><p style="margin:0"><b data-t="e1">Diploma in Tool &amp; Die Engineering</b><br><span style="color:var(--mute)" data-t="e2">AWH Polytechnic College, Calicut, India · 2009 to 2012</span></p></div>
+  </aside>
+ </div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+ <div class="sechead"><h2 data-t="h_work">From panel to finished interior</h2><p class="lead" data-t="wk_lead">Kitchens, wardrobes and dressing rooms whose components were cut, bored, edged and machined on the lines I run.</p></div>
+ <div class="gal work clip">{<button class="g" type="button"><img src="images/i-001.jpg" alt="L-shaped walk-in closet" loading="lazy"><span><b data-t="g1t">L-shaped walk-in closet</b><em data-t="g1d">Glass-door wardrobes, open shelving and integrated drawers</em></span></button><button class="g" type="button"><img src="images/i-002.jpg" alt="Two-tone handleless kitchen" loading="lazy"><span><b data-t="g2t">Two-tone handleless kitchen</b><em data-t="g2d">Grey base drawers, white wall units</em></span></button><button class="g" type="button"><img src="images/i-003.jpg" alt="Inner drawer systems" loading="lazy"><span><b data-t="g3t">Inner drawer systems</b><em data-t="g3d">Handleless profiles, LED channels</em></span></button><button class="g" type="button"><img src="images/i-004.jpg" alt="Dressing room &amp; island" loading="lazy"><span><b data-t="g4t">Dressing room &amp; island</b><em data-t="g4d">Glass-top accessory drawers</em></span></button><button class="g" type="button"><img src="images/i-005.jpg" alt="Bedroom &amp; vanity suite" loading="lazy"><span><b data-t="g5t">Bedroom &amp; vanity suite</b><em data-t="g5d">Wall cladding, floating vanity</em></span></button><button class="g" type="button"><img src="images/i-006.jpg" alt="U-shaped counter assembly" loading="lazy"><span><b data-t="g6t">U-shaped counter assembly</b><em data-t="g6d">Large custom reception / workstation counter</em></span></button><button class="g" type="button"><img src="images/i-007.jpg" alt="Walk-in closet with island" loading="lazy"><span><b data-t="g7t">Walk-in closet with island</b><em data-t="g7d">Full-height wardrobes with LED profiles</em></span></button>}</div><div class="more"><button class="btn" type="button"></button></div>
+</div></section>
+
+<section class="band moon" id="moonkids"><div class="wrap">
+ <div class="sechead"><h2 data-t="h_mk">Play and learning spaces at Moonkids</h2><p class="lead" data-t="mk_lead">Educational furniture and children's play products I nested and programmed for the CNC router at Moonkids, Abu Dhabi, 2021 to 2022: play houses, lofts, role-play streets, classrooms and libraries.</p></div>
+ <div class="gal mk clip"><button class="g" type="button"><img src="images/i-022.jpg" alt="Outdoor play house" loading="lazy"><span><b data-t="g22t">Outdoor play house</b><em data-t="g22d">Climbing wall and twin slides</em></span></button><button class="g" type="button"><img src="images/i-023.jpg" alt="Play loft" loading="lazy"><span><b data-t="g23t">Play loft</b><em data-t="g23d">Climbing wall, rings and ball pit</em></span></button><button class="g" type="button"><img src="images/i-024.jpg" alt="Desert-theme activity room" loading="lazy"><span><b data-t="g24t">Desert-theme activity room</b><em data-t="g24d">Palm and camel cut-outs, peg boards</em></span></button><button class="g" type="button"><img src="images/i-025.jpg" alt="Nursery classroom" loading="lazy"><span><b data-t="g25t">Nursery classroom</b><em data-t="g25d">Role-play houses: supermarket and garage</em></span></button><button class="g" type="button"><img src="images/i-026.jpg" alt="Loft bed" loading="lazy"><span><b data-t="g26t">Loft bed</b><em data-t="g26d">Climbing wall and storage stairs</em></span></button><button class="g" type="button"><img src="images/i-027.jpg" alt="Jungle playroom" loading="lazy"><span><b data-t="g27t">Jungle playroom</b><em data-t="g27d">Tree house, slide and ball pit</em></span></button><button class="g" type="button"><img src="images/i-028.jpg" alt="Role-play street" loading="lazy"><span><b data-t="g28t">Role-play street</b><em data-t="g28d">Clinic, supermarket, café and garage with tunnel</em></span></button><button class="g" type="button"><img src="images/i-029.jpg" alt="Twin play houses over beds" loading="lazy"><span><b data-t="g29t">Twin play houses over beds</b><em data-t="g29d">With slide and round crawl-through</em></span></button><button class="g" type="button"><img src="images/i-030.jpg" alt="Bubble-window play loft" loading="lazy"><span><b data-t="g30t">Bubble-window play loft</b><em data-t="g30d">Soft slides and padded steps</em></span></button><button class="g" type="button"><img src="images/i-031.jpg" alt="Play street" loading="lazy"><span><b data-t="g31t">Play street</b><em data-t="g31d">Hospital, café and grocery market</em></span></button><button class="g" type="button"><img src="images/i-032.jpg" alt="School library" loading="lazy"><span><b data-t="g32t">School library</b><em data-t="g32d">Mobile book bins and children&#x27;s tables</em></span></button><button class="g" type="button"><img src="images/i-033.jpg" alt="Library with curved bookcases" loading="lazy"><span><b data-t="g33t">Library with curved bookcases</b><em data-t="g33d">Round shelving units</em></span></button><button class="g" type="button"><img src="images/i-034.jpg" alt="Classroom" loading="lazy"><span><b data-t="g34t">Classroom</b><em data-t="g34d">Hexagonal tables and storage units</em></span></button></div><div class="more"><button class="btn" type="button"></button></div>
+</div></section>
+
+<section class="band floor" id="floor"><div class="wrap">
+ <div class="sechead"><h2 data-t="h_floor">The machines I program and run</h2><p class="lead" data-t="fl_lead">Every finished piece starts here: drawing, cutting list, nesting, then sizing, boring, routing and edgebanding.</p></div>
+ <article class="feat" aria-labelledby="fh">
+  <div class="fi"><video src="images/v-002.mp4" poster="images/i-018.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Biesse Rover A-S 1332 running"></video></div>
+  <div class="ft">
+   <span class="badge" data-t="fe_b">Featured machine</span>
+   <h3 id="fh">Biesse Rover A-S 1332</h3>
+   <p data-t="fe_p">The CNC machining centre I programmed and ran for three years in Doha: nesting, drilling, grooving and routing of cabinet panels, programmed in Biesse Works.</p>
+   <dl>
+    <dt data-t="fe_d1">Software</dt><dd>Biesse Works</dd>
+    <dt data-t="fe_d2">Where</dt><dd data-t="fe_d2v">Al Ali Engineering, Doha, Qatar · 2015 to 2018</dd>
+    <dt data-t="fe_d3">Produced</dt><dd data-t="fe_d3v">Wardrobes, vanities, ceilings, mesh elements, tables and cupboards</dd>
+   </dl>
+  </div>
+ </article>
+ <article class="vid" aria-labelledby="vh">
+  <video src="images/v-001.mp4" poster="images/v-001-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Blue Elephant CNC router running"></video>
+  <div>
+   <span class="badge" data-t="v_b">See it running</span>
+   <h3 id="vh" data-t="v_t">Blue Elephant CNC router at work</h3>
+   <p data-t="v_p">The Blue Elephant ELECNC 1535 ATC on the floor: the controller, a carved MDF panel on the bed and the automatic tool changer.</p>
+   <div class="chips"><span data-t="v_c1">2D nesting and routing</span><span data-t="v_c2">Automatic tool change</span><span data-t="v_c3">Carving</span></div>
+  </div>
+ </article>
+ <article class="col" aria-labelledby="nh">
+  <div>
+   <span class="badge" data-t="nx_b">On the floor today</span>
+   <h3 id="nh">Nanxing NCB2412S</h3>
+   <p data-t="nx_p">CNC 6-sided drilling machine: drills all six faces of a cabinet panel, straight from the program on the controller.</p>
+   <div class="chips"><span data-t="nx_c1">6-sided drilling</span><span data-t="nx_c2">Batch boring of cabinet panels</span><span data-t="nx_c3">Program-driven</span></div>
+  </div>
+  <div class="cg"><button class="g" type="button"><img src="images/i-019.jpg" alt="Nanxing NCB2412S drilling machine with a stack of drilled cabinet panels" loading="lazy"><span hidden><b data-t="nxt">Nanxing NCB2412S</b><em data-t="nxd">CNC 6-sided drilling machine</em></span></button><button class="g" type="button"><img src="images/i-020.jpg" alt="Nanxing NCB2412S drilling head and controller" loading="lazy"><span hidden><b data-t="nxt">Nanxing NCB2412S</b><em data-t="nxd">CNC 6-sided drilling machine</em></span></button><button class="g" type="button"><img src="images/i-021.jpg" alt="Nanxing NCB2412S controller showing a side panel program" loading="lazy"><span hidden><b data-t="nxt">Nanxing NCB2412S</b><em data-t="nxd">CNC 6-sided drilling machine</em></span></button></div>
+ </article>
+ <div class="gal fl clip"><button class="g" type="button"><img src="images/i-018.jpg" alt="Biesse Rover A-S 1332" loading="lazy"><span><b data-t="g18t">Biesse Rover A-S 1332</b><em data-t="g18d">CNC machining centre on the shop floor</em></span></button><button class="g" type="button"><img src="images/i-009.jpg" alt="Blue Elephant CNC router" loading="lazy"><span><b data-t="g9t">Blue Elephant CNC router</b><em data-t="g9d">2D nesting and routing</em></span></button><button class="g" type="button"><img src="images/i-010.jpg" alt="SCM beam saw" loading="lazy"><span><b data-t="g10t">SCM beam saw</b><em data-t="g10d">Panel sizing from cutting lists</em></span></button><button class="g" type="button"><img src="images/i-011.jpg" alt="SCM CNC machining centre" loading="lazy"><span><b data-t="g11t">SCM CNC machining centre</b><em data-t="g11d">Drilling, grooving and routing</em></span></button><button class="g" type="button"><img src="images/i-012.jpg" alt="Nanxing boring machine" loading="lazy"><span><b data-t="g12t">Nanxing boring machine</b><em data-t="g12d">Batch boring of cabinet panels</em></span></button><button class="g" type="button"><img src="images/i-013.jpg" alt="SCM edgebanding line" loading="lazy"><span><b data-t="g13t">SCM edgebanding line</b><em data-t="g13d">Edge finishing for cabinet parts</em></span></button><button class="g" type="button"><img src="images/i-014.jpg" alt="FORMAT edgebander" loading="lazy"><span><b data-t="g14t">FORMAT edgebander</b><em data-t="g14d">Edge processing</em></span></button><button class="g" type="button"><img src="images/i-015.jpg" alt="Lock &amp; hinge machine" loading="lazy"><span><b data-t="g15t">Lock &amp; hinge machine</b><em data-t="g15d">Door hardware machining</em></span></button><button class="g prod" type="button"><img src="images/i-016.jpg" alt="Holzher Lumina 1380 edgebander" loading="lazy"><span><b data-t="g16t">Holzher Lumina 1380 edgebander</b><em data-t="g16d">Edgebanding of cabinet panels</em></span></button></div><div class="more"><button class="btn" type="button"></button></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+ <div>
+  <h2 data-t="h_ct">Let's build something precise.</h2>
+  <p data-t="ct_p">Available for CNC programming and production leadership roles in the GCC.</p>
+  <div class="acts"><a class="btn" href="https://wa.me/966551896435"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg><span data-t="wa">Message on WhatsApp</span></a></div>
+ </div>
+ <div class="rows">
+  <div class="row"><div><small data-t="r1">Phone / WhatsApp</small><a href="tel:+966551896435" class="ltr">+966 55 189 6435</a></div><button class="btn" data-copy="+966551896435" data-t="copy">Copy</button></div>
+  <div class="row"><div><small data-t="r2">Email</small><a href="mailto:cnc.mun@gmail.com" class="ltr">cnc.mun@gmail.com</a></div><button class="btn" data-copy="cnc.mun@gmail.com" data-t="copy">Copy</button></div>
+  <div class="row"><div><small data-t="r3">Location</small><strong data-t="f_loc2">Jeddah, Saudi Arabia</strong></div></div>
+ </div>
+</div></section>
+<footer><span data-t="foot">© 2026 Abdul Muneer · CNC · Woodworking · Joinery</span><a href="#top" data-t="top">Back to top</a></footer>
+
+<dialog id="lb" aria-label="Photo viewer"><img id="lbi" alt=""><div class="lc"><b id="lbt"></b><span id="lbd"></span></div>
+ <div class="lbbar"><button class="btn" id="lbp" aria-label="Previous photo">‹</button><span class="n" id="lbn"></span><button class="btn" id="lbf" aria-label="Next photo">›</button><button class="btn go" id="lbx" data-t="close">Close</button></div></dialog>
+
+<script>
+{
+const AR={name1:"عبد المنير",name2:"عبد<br>المنير",n_about:"نبذة",n_proc:"مراحل العمل",n_exp:"الخبرات",n_work:"الأعمال",n_floor:"الآلات",n_contact:"تواصل",
+role:"مبرمج CNC أول · مشرف قسم CNC",
+intro:"أنقل الأثاث من الرسم الفني إلى القطعة النهائية: قوائم القص، وتوزيع القطع (Nesting)، وبرامج CNC، وخطوط المنشار اللوحي والتثقيب ولصق الحواف التي تحوّل الألواح إلى مطابخ وخزائن وتصاميم داخلية. مقيم في جدة، المملكة العربية السعودية.",
+b_touch:"تواصل معي",b_work:"شاهد الأعمال",cap1:"لوح 2440 × 1220 × 18 مم · 9 قطع · اضغط على قطعة للانتقال إليها",cap2:"مسار الراوتر باللون البرتقالي",
+s1:"سنوات في برمجة وتشغيل CNC",s2:"دول خليجية",s2b:"السعودية · الإمارات · عُمان · قطر",s3:"منصات برمجيات CAD / CAM و CNC",s4:"مواد مُشغَّلة",s4b:"خشب · حجر · معادن",
+h_about:"نبذة",a_lead:"مبرمج CNC ومشرف إنتاج بخبرة تزيد على 10 سنوات في تصنيع الأثاث والنجارة في السعودية والإمارات وعُمان وقطر.",
+a_p1:"أنقل التصميم من الرسم إلى القطعة النهائية: مراجعة الرسومات الفنية، وإعداد قوائم القص، والبرمجة وتوزيع القطع على راوترات CNC، وتشغيل خطوط المنشار اللوحي والتثقيب ولصق الحواف التي تحوّل الألواح إلى مطابخ وخزائن وتصاميم داخلية.",
+a_p2:"أقود حاليًا قسم آلات CNC في IHOME بجدة. مؤهلي دبلوم في هندسة العدد والقوالب.",
+f_loc:"الموقع",f_loc2:"جدة، المملكة العربية السعودية",f_now:"حاليًا",f_now2:"مشرف قسم آلات CNC، IHOME",f_lang:"اللغات",f_lang2:"الإنجليزية · العربية · الهندية · المالايالامية · التاميلية",f_edu:"التعليم",f_edu2:"دبلوم هندسة العدد والقوالب",
+figcap:"مطبخ وجزيرة، قُصّت قطعها وثُقبت ولُصقت حوافها على الخطوط التي أديرها",
+c1:"من الرسم إلى القطعة النهائية",c1p:"مراجعة الرسومات الفنية وقوائم القص وتوزيع القطع وبرامج CNC، وصولًا إلى التشغيل والتثقيب ولصق الحواف.",
+c2:"خشب وحجر ومعادن",c2p:"تشغيل الألواح على راوتر CNC، وتشكيل الرخام والحجر ثنائي وثلاثي الأبعاد، والقص بليزر CNC للقشرة الخشبية والمعادن.",
+c3:"قيادة صالة الآلات",c3p:"الإشراف على قسم CNC: ضبط الآلات ومعايرتها وتشخيص الأعطال والحفاظ على سير الإنتاج.",
+h_proc:"كيف تُصنع القطعة",p_lead:"كل لوح في مطبخ أو خزانة يمر بالمسار نفسه: الرسم، ثم قائمة القص، ثم التوزيع، ثم التقطيع والتثقيب والتشكيل ولصق الحواف.",
+h_exp:"عقد من العمل في صالة الإنتاج",x_soft:"البرمجيات",x_cn:"وحدات تحكم CNC صينية",x_mach:"الآلات",m1:"راوترات CNC",m2:"مناشير لوحية",m3:"آلات لصق الحواف",m4:"التثقيب",m4d:"آلات تثقيب الخزائن Nanxing",m5:"أخرى",m5d:"آلات الأقفال والمفصلات، ليزر CNC (قشرة خشبية ومعادن)، راوتر CNC للحجر",
+x_flow:"سير العمل",w1:"مراجعة الرسومات",w2:"قوائم القص",w3:"التوزيع ثنائي الأبعاد",w4:"تشكيل الحجر ثلاثي الأبعاد",w5:"ضبط الآلات",w6:"المعايرة",w7:"تشخيص الأعطال",w8:"تدفق المواد",
+x_edu:"التعليم",e1:"دبلوم هندسة العدد والقوالب",e2:"كلية AWH للفنون التطبيقية، كاليكوت، الهند · 2009 إلى 2012",
+h_work:"من اللوح إلى التصميم الداخلي النهائي",wk_lead:"مطابخ وخزائن ملابس وغرف تبديل قُصّت مكوناتها وثُقبت ولُصقت حوافها وشُغّلت على الخطوط التي أديرها.",
+h_floor:"الآلات التي أبرمجها وأشغّلها",fl_lead:"كل قطعة نهائية تبدأ هنا: الرسم، ثم قائمة القص، ثم التوزيع، ثم التقطيع والتثقيب والتشكيل ولصق الحواف.",
+h_ct:"لنصنع شيئًا دقيقًا.",ct_p:"متاح لأدوار برمجة CNC وقيادة الإنتاج في دول الخليج.",wa:"راسلني على واتساب",r1:"الهاتف / واتساب",r2:"البريد الإلكتروني",r3:"الموقع",copy:"نسخ",
+foot:"© 2026 عبد المنير · CNC · نجارة · أعمال خشبية",top:"العودة للأعلى",close:"إغلاق",
+g1t:"غرفة ملابس على شكل L",g1d:"خزائن بأبواب زجاجية ورفوف مفتوحة وأدراج مدمجة",g2t:"مطبخ بلونين بدون مقابض",g2d:"أدراج سفلية رمادية ووحدات علوية بيضاء",g3t:"أنظمة الأدراج الداخلية",g3d:"قطاعات بدون مقابض ومجاري إضاءة LED",g4t:"غرفة تبديل وجزيرة",g4d:"أدراج إكسسوارات بسطح زجاجي",g5t:"جناح نوم ووحدة زينة",g5d:"تكسية جدارية ووحدة مغسلة معلّقة",g6t:"كاونتر على شكل U",g6d:"كاونتر استقبال / محطة عمل كبير حسب الطلب",g7t:"غرفة ملابس بجزيرة",g7d:"خزائن بارتفاع كامل مع قطاعات LED",
+g8t:"رسومات تنفيذية",g8d:"واجهات وتقسيمات داخلية على AutoCAD مُعدّة لـ CNC",g9t:"راوتر CNC من Blue Elephant",g9d:"توزيع وتشكيل ثنائي الأبعاد",g10t:"منشار لوحي SCM",g10d:"تقطيع الألواح من قوائم القص",g11t:"مركز تشغيل CNC من SCM",g11d:"حفر وتفريز وتشكيل",g12t:"آلة تثقيب Nanxing",g12d:"تثقيب ألواح الخزائن على دفعات",g13t:"خط لصق حواف SCM",g13d:"تشطيب حواف قطع الخزائن",g14t:"آلة لصق حواف FORMAT",g14d:"معالجة الحواف",g15t:"آلة الأقفال والمفصلات",g15d:"تشغيل تجهيزات الأبواب",g16t:"آلة لصق حواف Holzher Lumina 1380",g16d:"لصق حواف ألواح الخزائن",g18t:"Biesse Rover A-S 1332",g18d:"مركز تشغيل CNC في صالة الإنتاج",fe_t:"Biesse Rover A-S 1332",h_mk:"مساحات اللعب والتعلّم في Moonkids",mk_lead:"أثاث تعليمي ومنتجات لعب للأطفال قمت بتوزيعها وبرمجتها على راوتر CNC في Moonkids، أبوظبي، 2021 إلى 2022: بيوت لعب ولوفتات وشوارع لعب أدوار وفصول ومكتبات.",g22t:"بيت لعب خارجي",g22d:"جدار تسلق وزلاقتان",g23t:"لوفت لعب",g23d:"جدار تسلق وحلقات ومسبح كرات",g24t:"غرفة أنشطة بطابع صحراوي",g24d:"نخلة وجمل مقصوصان ولوحات أنشطة",g25t:"فصل حضانة",g25d:"بيوت لعب أدوار: سوبرماركت وكراج",g26t:"سرير علوي",g26d:"جدار تسلق ودرج بأدراج تخزين",g27t:"غرفة لعب بطابع الغابة",g27d:"بيت شجرة وزلاقة ومسبح كرات",g28t:"شارع لعب الأدوار",g28d:"عيادة وسوبرماركت ومقهى وكراج مع نفق",g29t:"بيتا لعب فوق سريرين",g29d:"مع زلاقة ونفق دائري",g30t:"لوفت بنوافذ دائرية",g30d:"زلاقات ودرج طري",g31t:"شارع لعب",g31d:"مستشفى ومقهى وبقالة",g32t:"مكتبة مدرسية",g32d:"صناديق كتب متنقلة وطاولات أطفال",g33t:"مكتبة برفوف منحنية",g33d:"رفوف كتب دائرية",g34t:"فصل دراسي",g34d:"طاولات سداسية ووحدات تخزين",nxt:"Nanxing NCB2412S",nxd:"آلة تثقيب CNC سداسية الأوجه",nx_b:"في صالة الإنتاج اليوم",nx_p:"آلة تثقيب CNC سداسية الأوجه: تثقب الأوجه الستة للوح الخزانة مباشرة من البرنامج على وحدة التحكم.",nx_c1:"تثقيب سداسي الأوجه",nx_c2:"تثقيب ألواح الخزائن على دفعات",nx_c3:"تشغيل بالبرنامج",v_b:"شاهدها تعمل",v_t:"راوتر Blue Elephant أثناء العمل",v_p:"آلة Blue Elephant ELECNC 1535 ATC في صالة الإنتاج: وحدة التحكم، ولوح MDF محفور على الطاولة، ومغيّر العدد الآلي.",v_c1:"توزيع وتشكيل ثنائي الأبعاد",v_c2:"تغيير العدد آليًا",v_c3:"الحفر الزخرفي",fe_c:"مركز تشغيل CNC",fe_b:"الآلة المميزة",fe_p:"مركز تشغيل CNC الذي برمجته وشغّلته ثلاث سنوات في الدوحة: توزيع القطع والحفر والتفريز والتشكيل لألواح الخزائن، ببرمجة Biesse Works.",fe_d1:"البرنامج",fe_d2:"المكان",fe_d2v:"Al Ali Engineering، الدوحة، قطر · 2015 إلى 2018",fe_d3:"المنتجات",fe_d3v:"خزائن ملابس ووحدات مغاسل وأسقف وعناصر شبكية وطاولات ودواليب"};
+const EN={};
+let lang='en';
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const labelMore=()=>document.querySelectorAll('.more .btn').forEach(b=>{const g=b.parentNode.previousElementSibling,n=g.children.length,o=g.classList.contains('open'),a=lang==='ar';b.textContent=o?(a?'عرض أقل':'Show fewer'):(a?`استعرض كل الصور (${n})`:`Explore all ${n} photos`)});
+document.querySelectorAll('.more .btn').forEach(b=>b.addEventListener('click',()=>{const g=b.parentNode.previousElementSibling,o=g.classList.toggle('open');labelMore();if(!o)g.scrollIntoView({block:'start'})}));
+
+const ico={
+ draw:'<rect x="4" y="3" width="16" height="18" fill="none" stroke="#1a120b" stroke-width="2"/><path d="M8 8h8M8 12h8M8 16h5" stroke="#1a120b" stroke-width="2"/>',
+ list:'<path d="M9 6h11M9 12h11M9 18h11" stroke="#1a120b" stroke-width="2"/><circle cx="5" cy="6" r="1.6" fill="#1a120b"/><circle cx="5" cy="12" r="1.6" fill="#1a120b"/><circle cx="5" cy="18" r="1.6" fill="#1a120b"/>',
+ nest:'<rect x="3" y="5" width="18" height="14" fill="none" stroke="#1a120b" stroke-width="2"/><path d="M11 5v14M11 12h10M16 12v7" stroke="#1a120b" stroke-width="2"/>',
+ saw:'<circle cx="12" cy="12" r="8" fill="none" stroke="#1a120b" stroke-width="2"/><circle cx="12" cy="12" r="2.5" fill="#1a120b"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M5 19l2-2" stroke="#1a120b" stroke-width="2"/>',
+ bore:'<rect x="3" y="14" width="18" height="6" fill="none" stroke="#1a120b" stroke-width="2"/><path d="M7 3v9M12 3v9M17 3v9" stroke="#1a120b" stroke-width="2"/><circle cx="7" cy="17" r="1.3" fill="#1a120b"/><circle cx="12" cy="17" r="1.3" fill="#1a120b"/><circle cx="17" cy="17" r="1.3" fill="#1a120b"/>',
+ route:'<path d="M4 18c3-8 6 2 9-6s5-2 7-6" fill="none" stroke="#1a120b" stroke-width="2.2"/><circle cx="20" cy="6" r="2.4" fill="#1a120b"/>',
+ edge:'<rect x="4" y="6" width="14" height="12" fill="none" stroke="#1a120b" stroke-width="2"/><path d="M20 4v16" stroke="#1a120b" stroke-width="3"/>'};
+const steps=[
+ ["draw","Drawing review","Check shop drawings, elevations and internal layouts before anything is cut.","AutoCAD · SketchUp","مراجعة الرسومات","التحقق من الرسومات التنفيذية والواجهات والتقسيمات الداخلية قبل أي قص."],
+ ["list","Cutting list","Break each unit into panels with sizes, material and edging.","IMOS","قائمة القص","تفكيك كل وحدة إلى ألواح بمقاساتها وخاماتها وحوافها."],
+ ["nest","Nesting & program","Nest parts on full boards and write the CNC programs.","Biesse Works · ArtCAM","التوزيع والبرمجة","توزيع القطع على الألواح الكاملة وكتابة برامج CNC."],
+ ["saw","Sizing","Cut panels to size from the cutting list.","SCM · FORMAT beam saws","التقطيع","قص الألواح بالمقاسات من قائمة القص."],
+ ["bore","Boring","Batch boring of cabinet panels.","Nanxing","التثقيب","تثقيب ألواح الخزائن على دفعات."],
+ ["route","Routing","Drilling, grooving and routing on CNC.","Biesse Rover · Blue Elephant · SCM","التشكيل","الحفر والتفريز والتشكيل على آلات CNC."],
+ ["edge","Edgebanding","Edge finishing for cabinet parts.","SCM · FORMAT · Holzher","لصق الحواف","تشطيب حواف قطع الخزائن."]];
+const jobs=[
+ [["Feb 2023","Present","CNC Machine Department Supervisor","IHOME · Jeddah, Saudi Arabia",["Program, set up and run the department's woodworking machines: CNC routers, beam saws, boring machines and lock-and-hinge machines.","Turn digital designs into finished furniture components while holding tight dimensional tolerances.","Diagnose faults in machine controls and automation software, calibrate machines and keep downtime low."]],
+  ["فبراير 2023","حتى الآن","مشرف قسم آلات CNC","IHOME · جدة، المملكة العربية السعودية",["برمجة وضبط وتشغيل آلات النجارة في القسم: راوترات CNC والمناشير اللوحية وآلات التثقيب وآلات الأقفال والمفصلات.","تحويل التصاميم الرقمية إلى مكونات أثاث نهائية مع الالتزام بدقة الأبعاد.","تشخيص أعطال أنظمة التحكم وبرمجيات الأتمتة، ومعايرة الآلات وتقليل فترات التوقف."]]],
+ [["Oct 2021","Nov 2022","CNC Router Programmer","Moonkids · Abu Dhabi, UAE",["2D nesting and CNC router programming for educational furniture and children's play products."]],
+  ["أكتوبر 2021","نوفمبر 2022","مبرمج راوتر CNC","Moonkids · أبوظبي، الإمارات",["توزيع ثنائي الأبعاد وبرمجة راوتر CNC للأثاث التعليمي ومنتجات ألعاب الأطفال."]]],
+ [["May 2018","Sep 2020","CNC Programmer & Operator","Al Rabyah National Contracting & Maintenance Co. · Muscat, Oman",["CNC router programming and operation for wood.","CNC laser cutting for wood veneer and for metal.","2D and 3D CNC routing of marble and stone."]],
+  ["مايو 2018","سبتمبر 2020","مبرمج ومشغّل CNC","Al Rabyah National Contracting & Maintenance Co. · مسقط، عُمان",["برمجة وتشغيل راوتر CNC للخشب.","القص بليزر CNC للقشرة الخشبية والمعادن.","تشكيل الرخام والحجر بتقنية CNC ثنائية وثلاثية الأبعاد."]]],
+ [["Jan 2015","Apr 2018","CNC Operator & Programmer","Al Ali Engineering · Doha, Qatar",["Programmed and ran a Biesse Rover A-S 1332 with Biesse Works, plus Holzher edgebanders.","Produced wardrobes, vanities, ceilings, mesh elements, tables and cupboards."]],
+  ["يناير 2015","أبريل 2018","مشغّل ومبرمج CNC","Al Ali Engineering · الدوحة، قطر",["برمجة وتشغيل Biesse Rover A-S 1332 باستخدام Biesse Works، إضافة إلى آلات لصق الحواف Holzher.","إنتاج خزائن ملابس ووحدات مغاسل وأسقف وعناصر شبكية وطاولات ودواليب."]]]];
+const renderLists=()=>{
+ const a=lang==='ar';
+ document.getElementById('steps').innerHTML=steps.map(s=>`<li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${ico[s[0]]}</svg></div><h3>${esc(a?s[4]:s[1])}</h3><p>${esc(a?s[5]:s[2])}</p><small class="ltr">${esc(s[3])}</small></li>`).join('');
+ document.getElementById('jobs').innerHTML=jobs.map(p=>{const j=p[a?1:0];return `<div class="job"><div class="when">${esc(j[0])}<small>${a?'إلى':'to'} ${esc(j[1])}</small></div><div><h3>${esc(j[2])}</h3><div class="at">${esc(j[3])}</div><ul>${j[4].map(b=>`<li>${esc(b)}</li>`).join('')}</ul></div></div>`}).join('');
+};
+
+/* nesting sheet: parts in mm on a 2440 x 1220 board */
+const parts=[
+ {x:12,y:12,w:900,h:596,t:"Experience",a:"الخبرات",h2:"#experience",holes:1},
+ {x:926,y:12,w:900,h:596,t:"Finished work",a:"الأعمال",h2:"#work",cups:1},
+ {x:1840,y:12,w:588,h:596,t:"Machines",a:"الآلات",h2:"#floor"},
+ {x:12,y:622,w:596,h:586,t:"Profile",a:"نبذة",h2:"#about",holes:1},
+ {x:622,y:622,w:700,h:380,t:"Process",a:"مراحل العمل",h2:"#process"},
+ {x:1336,y:622,w:490,h:380,t:"Contact",a:"تواصل",h2:"#contact"},
+ {x:1840,y:622,w:588,h:280,t:"Shelf",a:"رف",f:1,holes:1},
+ {x:622,y:1016,w:1204,h:192,t:"Kick plate",a:"وزرة",f:1},
+ {x:1840,y:916,w:588,h:292,t:"Drawer front",a:"واجهة درج",f:1}
+];
+const svg=document.getElementById('sheet');
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* router: cuts each part in turn, rapid move to the next */
+let cuts=[];const CUT=2600,RAP=600;
+const rectPath=r=>`M${r.x} ${r.y}H${r.x+r.w}V${r.y+r.h}H${r.x}Z`;
+const along=(r,f)=>{const per=2*(r.w+r.h);let d=f*per;const pts=[[r.x,r.y]];
+ const segs=[[r.x+r.w,r.y,r.w],[r.x+r.w,r.y+r.h,r.h],[r.x,r.y+r.h,r.w],[r.x,r.y,r.h]];let cx=r.x,cy=r.y;
+ for(const [nx,ny,len] of segs){if(d>=len){pts.push([nx,ny]);cx=nx;cy=ny;d-=len}else{const t=len?d/len:0;cx=cx+(nx-cx)*t;cy=cy+(ny-cy)*t;pts.push([cx,cy]);break}}
+ return {d:'M'+pts.map(p=>p.join(' ')).join('L'),x:cx,y:cy}};
+const tick=now=>{
+ const D=document.getElementById('tpd'),C=document.getElementById('tpc'),R=document.getElementById('tpr'),B=document.getElementById('tpb');
+ if(!D||!cuts.length)return;
+ if(rm){D.setAttribute('d',cuts.map(rectPath).join(''));C.setAttribute('d','');B.setAttribute('cx',cuts[0].x);B.setAttribute('cy',cuts[0].y);return}
+ const n=cuts.length,cyc=n*(CUT+RAP),t=now%cyc,i=Math.floor(t/(CUT+RAP)),ph=t-i*(CUT+RAP),r=cuts[i];
+ D.setAttribute('d',cuts.slice(0,i).map(rectPath).join(''));
+ if(ph<CUT){const a=along(r,ph/CUT);C.setAttribute('d',a.d);B.setAttribute('cx',a.x);B.setAttribute('cy',a.y);R.setAttribute('x1',0);R.setAttribute('x2',0);R.setAttribute('y1',0);R.setAttribute('y2',0)}
+ else{C.setAttribute('d',rectPath(r));const nx=cuts[(i+1)%n],f=(ph-CUT)/RAP,x=r.x+(nx.x-r.x)*f,y=r.y+(nx.y-r.y)*f;
+  R.setAttribute('x1',r.x);R.setAttribute('y1',r.y);R.setAttribute('x2',x);R.setAttribute('y2',y);B.setAttribute('cx',x);B.setAttribute('cy',y)}
+};
+const loop=now=>{tick(now);if(!rm)requestAnimationFrame(loop)};
+requestAnimationFrame(loop);
+const draw=()=>{
+ const W=svg.parentNode.clientWidth;
+ if(!W)return;
+ const up=false,fs=Math.max(13,Math.min(20,W/60));
+ const BW=up?1220:2440,BH=up?2440:1220,k=W/BW,H=Math.round(BH*k);
+ svg.setAttribute('height',H);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ const P=p=>up?{x:p.y,y:p.x,w:p.h,h:p.w}:{x:p.x,y:p.y,w:p.w,h:p.h};
+ let o=`<rect x="0" y="0" width="${W}" height="${H}" rx="4" fill="var(--board)" stroke="var(--line)"/>`;
+ for(let i=0;i<14;i++){const y=(i+.5)*H/14;o+=`<path d="M0 ${y} C ${W*.3} ${y+6}, ${W*.6} ${y-6}, ${W} ${y+3}" stroke="#342a21" stroke-width="1" fill="none"/>`}
+ parts.forEach(p0=>{
+  const p=P(p0),x=p.x*k,y=p.y*k,w=p.w*k,h=p.h*k,lab=lang==='ar'?p0.a:p0.t,dim=`${p0.w} × ${p0.h}`;
+  let g=`<rect class="p" x="${x}" y="${y}" width="${w}" height="${h}" rx="2"/>`;
+  if(p0.holes){const r=Math.max(2,5*k),n=Math.floor((up?h:w)/(32*k*4));for(let j=1;j<n;j++){const a=j*32*k*4;g+=up?`<circle class="hole" cx="${x+37*k}" cy="${y+a}" r="${r}"/><circle class="hole" cx="${x+w-37*k}" cy="${y+a}" r="${r}"/>`:`<circle class="hole" cx="${x+a}" cy="${y+37*k}" r="${r}"/><circle class="hole" cx="${x+a}" cy="${y+h-37*k}" r="${r}"/>`}}
+  if(p0.cups){[.2,.8].forEach(f=>{g+=up?`<circle class="hole" cx="${x+22*k}" cy="${y+h*f}" r="${Math.max(4,17.5*k)}"/>`:`<circle class="hole" cx="${x+w*f}" cy="${y+22*k}" r="${Math.max(4,17.5*k)}"/>`})}
+  if(w>lab.length*fs*.55+8&&h>fs*2.2){g+=`<text class="t" x="${x+w/2}" y="${y+h/2+fs*.3}" text-anchor="middle" style="font-size:${fs}px">${lab}</text>`;if(h>70&&w>96)g+=`<text class="d" x="${x+w/2}" y="${y+h/2+22}" text-anchor="middle" direction="ltr">${dim}</text>`}
+  o+=p0.f?`<g class="part filler">${g}</g>`:`<g class="part"><a href="${p0.h2}" aria-label="${lab}">${g}</a></g>`;
+ });
+ const off=6*k+3;
+ cuts=[0,1,2,6,8,5,4,7,3].map(i=>{const c=P(parts[i]);return {x:c.x*k-off,y:c.y*k-off,w:c.w*k+2*off,h:c.h*k+2*off}});
+ o+=`<g id="tp"><path class="done" id="tpd"/><line class="rapid" id="tpr"/><path class="path" id="tpc"/><circle class="bit" id="tpb" r="${Math.max(5,9*k)}"/></g>`;
+ svg.innerHTML=o;
+ tick(performance.now());
+};
+const ro=new ResizeObserver(draw);ro.observe(svg.parentNode);
+
+/* language switch */
+const tEls=[...document.querySelectorAll('[data-t]')];
+tEls.forEach(e=>{if(!(e.dataset.t in EN))EN[e.dataset.t]=e.innerHTML});
+const btn=document.getElementById('lang');
+const setLang=l=>{
+ lang=l;const a=l==='ar',root=document.documentElement;
+ root.lang=l;root.dir=a?'rtl':'ltr';
+ tEls.forEach(e=>{const v=(a?AR:EN)[e.dataset.t];if(v!=null)e.innerHTML=v});
+ btn.textContent=a?'English':'العربية';btn.lang=a?'en':'ar';
+ renderLists();draw();labelMore();
+ try{localStorage.setItem('am-lang',l)}catch(e){}
+};
+btn.addEventListener('click',()=>setLang(lang==='ar'?'en':'ar'));
+let saved='en';try{saved=localStorage.getItem('am-lang')||'en'}catch(e){}
+setLang(saved==='ar'?'ar':'en');
+
+/* photo viewer */
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbt=document.getElementById('lbt'),lbd=document.getElementById('lbd'),lbn=document.getElementById('lbn');
+const gs=[...document.querySelectorAll('.g')];let cur=0;
+const show=i=>{cur=(i+gs.length)%gs.length;const b=gs[cur],im=b.querySelector('img');lbi.src=im.src;lbi.alt=im.alt;lbt.textContent=b.querySelector('b').textContent;lbd.textContent=b.querySelector('em').textContent;lbn.textContent=`${cur+1} / ${gs.length}`};
+gs.forEach((b,i)=>b.addEventListener('click',()=>{show(i);try{lb.showModal()}catch(e){}}));
+document.getElementById('lbx').addEventListener('click',()=>lb.close());
+document.getElementById('lbp').addEventListener('click',()=>show(cur-1));
+document.getElementById('lbf').addEventListener('click',()=>show(cur+1));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{const rtl=lang==='ar';if(e.key==='ArrowRight')show(cur+(rtl?-1:1));if(e.key==='ArrowLeft')show(cur+(rtl?1:-1))});
+
+/* copy buttons */
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const a=lang==='ar';try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent=a?'تم النسخ':'Copied'}catch(e){b.textContent=a?'حدّد وانسخ':'Select and copy'}setTimeout(()=>b.textContent=a?'نسخ':'Copy',1800)}));
+}
+</script>
+</body>
+</html>
